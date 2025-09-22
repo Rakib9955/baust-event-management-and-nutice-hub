@@ -1,4 +1,5 @@
 # 📢 BAUST Event & Notice Hub 🎉
+<img width="478" height="510" alt="Screenshot 2025-09-22 122658" src="https://github.com/user-attachments/assets/a2414a79-9f9d-44ec-94fc-9b55a9c5c5a3" />
 
 A centralized platform for managing **university events and notices** at **BAUST**.  
 This project aims to solve the problem of scattered, unorganized communication by providing one reliable mobile hub for **notices, announcements, and events**.
